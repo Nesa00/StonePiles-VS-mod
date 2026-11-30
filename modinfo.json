@@ -1,0 +1,16 @@
+{
+  "type": "content",
+  "modid": "stonepiles",
+  "name": "Stone Piles",
+  "authors": [
+    "Nesa"
+  ],
+  "description": "Stack all vanilla stones and coral chunks in neat 64-item ground piles across 8 rotating layers.",
+  "version": "1.0.0",
+  "side": "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": true,
+  "dependencies": {
+    "game": "1.22.7"
+  }
+}

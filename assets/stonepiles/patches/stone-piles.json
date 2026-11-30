@@ -1,0 +1,180 @@
+[
+  {
+    "file": "game:itemtypes/resource/stone.json",
+    "op": "replace",
+    "path": "/behaviorsByType/stone-chalk",
+    "value": [
+      {
+        "name": "GroundStorable",
+        "properties": {
+          "layout": "Stacking",
+          "ctrlKey": false,
+          "stackingModel": "stonepiles:item/stone-pile",
+          "upSolid": true,
+          "modelItemsToStackSizeRatio": 2.0,
+          "stackingCapacity": 64,
+          "transferQuantity": 1,
+          "bulkTransferQuantity": 8,
+          "collisionBox": {
+            "x1": 0,
+            "y1": 0,
+            "z1": 0,
+            "x2": 1,
+            "y2": 0.125,
+            "z2": 1
+          },
+          "cbScaleYByLayer": 0.125
+        }
+      },
+      {
+        "name": "Throwable",
+        "properties": {
+          "damage": 1,
+          "thrownProjectileCode": "thrownitem",
+          "damageType": "BluntAttack",
+          "randomThrowYaw": true,
+          "dropOnImpactChance": 0.5
+        }
+      },
+      {
+        "name": "ArtPigment",
+        "properties": {
+          "decorBlockCodes": [
+            "caveart-chalk-1-*"
+          ],
+          "paintableOnBlockMaterials": [
+            "Stone",
+            "Wood",
+            "Brick",
+            "Ceramic",
+            "Metal",
+            "Meta"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "file": "game:itemtypes/resource/stone.json",
+    "op": "replace",
+    "path": "/behaviorsByType/stone-limestone",
+    "value": [
+      {
+        "name": "GroundStorable",
+        "properties": {
+          "layout": "Stacking",
+          "ctrlKey": false,
+          "stackingModel": "stonepiles:item/stone-pile",
+          "upSolid": true,
+          "modelItemsToStackSizeRatio": 2.0,
+          "stackingCapacity": 64,
+          "transferQuantity": 1,
+          "bulkTransferQuantity": 8,
+          "collisionBox": {
+            "x1": 0,
+            "y1": 0,
+            "z1": 0,
+            "x2": 1,
+            "y2": 0.125,
+            "z2": 1
+          },
+          "cbScaleYByLayer": 0.125
+        }
+      },
+      {
+        "name": "Throwable",
+        "properties": {
+          "damage": 1,
+          "thrownProjectileCode": "thrownitem",
+          "damageType": "BluntAttack",
+          "randomThrowYaw": true,
+          "dropOnImpactChance": 0.5
+        }
+      },
+      {
+        "name": "ArtPigment",
+        "properties": {
+          "decorBlockCodes": [
+            "caveart-chalk-1-*"
+          ],
+          "paintableOnBlockMaterials": [
+            "Stone",
+            "Wood",
+            "Brick",
+            "Ceramic",
+            "Metal",
+            "Meta"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "file": "game:itemtypes/resource/stone.json",
+    "op": "replace",
+    "path": "/behaviorsByType/*",
+    "value": [
+      {
+        "name": "GroundStorable",
+        "properties": {
+          "layout": "Stacking",
+          "ctrlKey": false,
+          "stackingModel": "stonepiles:item/stone-pile",
+          "upSolid": true,
+          "modelItemsToStackSizeRatio": 2.0,
+          "stackingCapacity": 64,
+          "transferQuantity": 1,
+          "bulkTransferQuantity": 8,
+          "collisionBox": {
+            "x1": 0,
+            "y1": 0,
+            "z1": 0,
+            "x2": 1,
+            "y2": 0.125,
+            "z2": 1
+          },
+          "cbScaleYByLayer": 0.125
+        }
+      },
+      {
+        "name": "Throwable",
+        "properties": {
+          "damage": 1,
+          "thrownProjectileCode": "thrownitem",
+          "damageType": "BluntAttack",
+          "randomThrowYaw": true,
+          "dropOnImpactChance": 0.5
+        }
+      }
+    ]
+  },
+  {
+    "file": "game:itemtypes/resource/stone-coral.json",
+    "op": "replace",
+    "path": "/behaviors",
+    "value": [
+      {
+        "name": "GroundStorable",
+        "properties": {
+          "layout": "Stacking",
+          "ctrlKey": false,
+          "stackingModel": "stonepiles:item/stone-pile",
+          "upSolid": true,
+          "modelItemsToStackSizeRatio": 2.0,
+          "stackingCapacity": 64,
+          "transferQuantity": 1,
+          "bulkTransferQuantity": 8,
+          "collisionBox": {
+            "x1": 0,
+            "y1": 0,
+            "z1": 0,
+            "x2": 1,
+            "y2": 0.125,
+            "z2": 1
+          },
+          "cbScaleYByLayer": 0.125
+        }
+      }
+    ]
+  }
+]
